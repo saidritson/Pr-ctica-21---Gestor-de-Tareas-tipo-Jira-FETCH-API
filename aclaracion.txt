@@ -1,0 +1,1 @@
+en esa carpeta hay 2 archivos html con el mismo nombre el bueno es el que esta dentro de la carpeta js
